@@ -1,31 +1,25 @@
 # Hi, I'm Edin 👋
 
-I build developer tools and automations — mostly demos and small, useful utilities that make developers’ lives easier.
+I build **developer tools**, **automations**, and **AI-powered demos** that make developers’ lives easier.
 
-In my day-to-day job I help enterprise developers get the most out of modern development tools and AI, so a lot of my work focuses on:
-- Integrating AI into existing dev workflows
-- Prototyping and demoing new developer experiences
-- Automating repetitive, boring tasks
+## 🚀 What I do
 
-## 🌱 What I'm working on
+- 🧩 Developer tooling & workflow automation  
+- 🤖 Bringing AI and coding agents into everyday dev work  
+- 🧪 Small, practical demos for enterprise development teams  
 
-- Building and refining developer tools and automation demos  
-- Exploring how coding agents change the way we write and maintain software  
-- Experimenting with ways to make AI more practical and reliable for everyday development  
+## 🧠 What interests me
 
-## 🚀 Featured projects
+- Making AI actually useful in real developer environments  
+- Improving developer experience (DX) with better tools  
+- Automating repetitive tasks so humans can focus on the hard problems  
 
-- [**GitHub Copilot Extension Starter**](https://github.com/edinc/github-copilot-extension-starter) – A starter project for building GitHub Copilot extensions and experimenting with AI-assisted developer experiences.  
-- [**Java Selenium Framework**](https://github.com/edinc/java-selenium-framework) – A Java-based Selenium framework for browser automation, testing, and demos.
+## 🛠 Stack
 
-## 🛠️ Tech I use
+`JavaScript` · `TypeScript` · `Java` · `Developer Tools` · `Automation` · `AI-assisted Development`
 
-- **Languages:** JavaScript, TypeScript, Java (and increasingly whatever coding agents can handle)  
-- **Focus areas:** Developer tools, automations, demos, AI-assisted development  
-- **Other interests:** Developer experience (DX), workflow automation, practical AI in enterprise environments  
-
-## 📫 Get in touch
+## 📫 Find me
 
 - GitHub: [@edinc](https://github.com/edinc)  
-- LinkedIn: [edin cenanovic](https://www.linkedin.com/in/edincenanovic/)  
+- LinkedIn: [Edin Cenanovic](https://www.linkedin.com/in/edincenanovic/)  
 - Website: [edincenanovic.com](https://edincenanovic.com/)
