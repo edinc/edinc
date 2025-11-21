@@ -20,6 +20,5 @@ I build **developer tools**, **automations**, and **AI-powered demos** that make
 
 ## 📫 Find me
 
-- GitHub: [@edinc](https://github.com/edinc)  
 - LinkedIn: [Edin Cenanovic](https://www.linkedin.com/in/edincenanovic/)  
 - Website: [edincenanovic.com](https://edincenanovic.com/)
